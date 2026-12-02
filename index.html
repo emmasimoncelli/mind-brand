@@ -26,281 +26,278 @@
   <li><a href="#applicazioni"><span>09</span>Le applicazioni</a></li>
   <li><a href="#scarica"><span>10</span>Scarica</a></li>
  </ol>
- <p class="bt mut">Linee guida del brand<br>versione 1.0 · dicembre 2026</p>
+ <p class="bt mut">Linee guida del brand<br>versione 1.1 · dicembre 2026</p>
 </nav>
 
 <main>
 
-<!-- copertina -->
-<section class="cover gr" id="copertina">
+<!-- copertina: il simbolo respira; tenendo premuto si raccoglie -->
+<section class="cap cover f-avorio gr" id="copertina">
  <svg class="lk" viewBox="0 0 354.5 151" aria-label="Mind" role="img"><use href="#lk"/></svg>
- <div class="pc" aria-hidden="true"><canvas id="cvCover"></canvas></div>
+ <button class="pc" type="button" id="pcCover" aria-label="Il pittogramma in grana: tieni premuto per farlo respirare"><canvas></canvas></button>
  <h1 class="t">Linee guida<i>del brand</i></h1>
  <div class="sub"><p class="sm">Mind · centro estetico e olistico</p><p class="sm">Abbraccia il tuo equilibrio</p></div>
 </section>
 
-<!-- 01 logo -->
-<section class="cap" id="logo"><div class="wrap">
- <div class="head rv"><p class="sm n">01</p><h2>Il <i>logo</i></h2><p>“mind” scritto a mano, in minuscolo. La i è una persona che abbraccia: è da lì che nasce il pittogramma. Il logo si usa solo dal file originale, mai ridisegnato o ricomposto con un carattere.</p></div>
- <figure class="rv"><div class="cell stage hero-logo on-avorio"><svg class="lk" viewBox="0 0 354.5 151" aria-label="Logo Mind" role="img"><use href="#lk"/></svg></div></figure>
-
- <div class="blk rv"><span class="sm">Versioni di colore</span>
-  <div class="grid g4">
-   <figure><div class="cell stage on-carta"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Prugna su carta</b>La versione principale.</figcaption></figure>
-   <figure><div class="cell stage on-scura"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Avorio su scura</b>Testata, footer, retro del buono.</figcaption></figure>
-   <figure><div class="cell stage on-lavanda"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Prugna su lavanda</b>Buono regalo e fondi colore.</figcaption></figure>
-   <figure><div class="cell stage on-oliva"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Avorio su oliva</b>Fondi colore, con misura.</figcaption></figure>
-  </div>
- </div>
-
- <div class="blk rv"><span class="sm">Area di rispetto e misure minime</span>
-  <div class="grid g2" style="align-items:center;gap:40px">
-   <div><div class="rispetto"><span class="q a">½ h</span><span class="q b">½ h</span><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div></div>
-   <div>
+<!-- 01 logo: il fondo cambia per tutto il capitolo -->
+<section class="cap f-carta" id="logo" data-nav="logo">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">01</p><h2>Il <i>logo</i></h2><p>“mind” scritto a mano, in minuscolo. La i è una persona che abbraccia: è da lì che nasce il pittogramma. Si usa solo dal file originale.</p></header>
+  <div class="tav rv">
+   <div class="stage"><div class="risp" id="risp"><svg class="lk scrivi" viewBox="0 0 354.5 151" aria-label="Logo Mind" role="img"><use href="#lk"/></svg><span class="q a">½ h</span><span class="q b">½ h</span><span class="q c">½ h</span><span class="q d">½ h</span></div></div>
+   <div class="pan">
+    <div><p class="sm" style="margin-bottom:10px">Versioni ammesse</p>
+     <div class="toggle" id="logoFondi" role="group" aria-label="Versione del logo">
+      <button type="button" data-f="carta" aria-pressed="true" data-uso="Prugna su carta. La versione principale: sito, carta intestata, documenti."><span>Prugna su carta</span></button>
+      <button type="button" data-f="scura" aria-pressed="false" data-uso="Avorio su scura. Testata, footer e retro del buono."><span>Avorio su scura</span></button>
+      <button type="button" data-f="lavanda" aria-pressed="false" data-uso="Prugna su lavanda. Buono regalo e fondi colore."><span>Prugna su lavanda</span></button>
+      <button type="button" data-f="oliva" aria-pressed="false" data-uso="Avorio su oliva. Solo grande, con misura."><span>Avorio su oliva</span></button>
+     </div></div>
+    <p class="uso" id="logoUso" aria-live="polite">Prugna su carta. La versione principale: sito, carta intestata, documenti.</p>
+    <div class="toggle" role="group" aria-label="Area di rispetto"><button type="button" id="rispBtn" aria-pressed="false"><span>Mostra l’area di rispetto</span></button></div>
     <ul class="rules">
-     <li><span>Area di rispetto</span><span>Attorno al logo resta libero almeno metà della sua altezza (½ h), su tutti i lati.</span></li>
-     <li><span>A schermo</span><span>Mai sotto i 100 px di larghezza.</span></li>
-     <li><span>In stampa</span><span>Mai sotto i 25 mm di larghezza.</span></li>
-     <li><span>Colori</span><span>Solo prugna o avorio, sempre in tinta piena.</span></li>
+     <li><span>Area di rispetto</span><span>Metà dell’altezza del logo, libera su ogni lato.</span></li>
+     <li><span>Misure minime</span><span>100 px a schermo, 25 mm in stampa.</span></li>
+     <li><span>Colore</span><span>Solo prugna o avorio, in tinta piena.</span></li>
     </ul>
    </div>
   </div>
  </div>
+</section>
 
- <div class="blk rv no"><span class="sm">Usi scorretti</span>
-  <div class="grid g4">
-   <figure class="x-stretch"><div class="cell stage on-carta"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Deformato</b>Non allargarlo né schiacciarlo.</figcaption></figure>
-   <figure class="x-rot"><div class="cell stage on-carta"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Ruotato</b>Sta sempre dritto.</figcaption></figure>
-   <figure class="x-shadow"><div class="cell stage on-avorio"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Con ombre o effetti</b>Niente ombre, rilievi digitali o sfumature.</figcaption></figure>
-   <figure class="x-outline"><div class="cell stage on-carta"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Solo contorno</b>Il tratto è sempre pieno.</figcaption></figure>
-   <figure class="x-font"><div class="cell stage on-carta"><span aria-hidden="true">mind</span></div><figcaption><b>Riscritto</b>Mai ricomporlo con un carattere.</figcaption></figure>
-   <figure><div class="cell stage x-cont"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Poco contrasto</b>Lavanda su oliva non si legge.</figcaption></figure>
-   <figure><div class="cell stage x-photo"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>Su foto carica</b>Solo su zone calme dell’immagine.</figcaption></figure>
-   <figure><div class="cell stage on-prugna" style="color:var(--oliva)"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></div><figcaption><b>In altri colori</b>Oliva e lavanda non vanno sul logo.</figcaption></figure>
+<section class="cap f-carta" id="logo-no" data-nav="logo">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">01 · continua</p><h2>Usi <i>scorretti</i></h2><p>Scegli un errore: il logo cambia per mostrarlo. Il logo resta sempre com’è, dritto, pieno, su un fondo calmo.</p></header>
+  <div class="tav inv rv">
+   <div class="pan">
+    <div class="toggle err-list" id="errori" role="group" aria-label="Usi scorretti">
+     <button type="button" data-e="stretch" aria-pressed="true" data-why="Deformato: non allargarlo né schiacciarlo."><span>Deformato</span></button>
+     <button type="button" data-e="rot" aria-pressed="false" data-why="Ruotato: sta sempre dritto."><span>Ruotato</span></button>
+     <button type="button" data-e="shadow" aria-pressed="false" data-why="Con ombre o effetti: niente ombre, rilievi digitali o sfumature."><span>Con ombre</span></button>
+     <button type="button" data-e="outline" aria-pressed="false" data-why="Solo contorno: il tratto è sempre pieno."><span>Solo contorno</span></button>
+     <button type="button" data-e="font" aria-pressed="false" data-why="Riscritto: mai ricomporlo con un carattere."><span>Riscritto</span></button>
+     <button type="button" data-e="cont" aria-pressed="false" data-why="Poco contrasto: lavanda su oliva non si legge."><span>Poco contrasto</span></button>
+     <button type="button" data-e="foto" aria-pressed="false" data-why="Su foto carica: solo su zone calme dell’immagine."><span>Su foto carica</span></button>
+     <button type="button" data-e="col" aria-pressed="false" data-why="In altri colori: oliva e lavanda non vanno sul logo."><span>In altri colori</span></button>
+     <button type="button" data-e="ok" aria-pressed="false" data-why="Così sì: il logo originale, prugna su avorio." style="grid-column:1/-1"><span>Così sì</span></button>
+    </div>
+    <p class="err-why" id="errWhy" aria-live="polite">Deformato: non allargarlo né schiacciarlo.</p>
+   </div>
+   <div class="stage err-stage" id="errStage" data-e="stretch"><span class="foto"></span><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg><span class="fx" aria-hidden="true">mind</span><span class="no"></span><span class="sm lab" id="errLab">No</span></div>
   </div>
  </div>
-</div></section>
+</section>
 
 <!-- 02 pittogramma -->
-<section class="cap" id="pittogramma"><div class="wrap">
- <div class="head rv"><p class="sm n">02</p><h2>Il <i>pittogramma</i></h2><p>La figura che abbraccia, presa dalla i del logo. Si usa da solo come segno del centro: favicon, timbri, fondi. La parte importante è il gesto delle braccia, non l’ovale del corpo.</p></div>
- <div class="pk-big rv">
-  <div class="cell stage on-avorio"><svg class="pk" viewBox="0 0 107.65 114.72" aria-label="Pittogramma Mind" role="img"><use href="#pk"/></svg></div>
-  <ul class="rules">
-   <li><span>Gesto</span><span>Braccia aperte verso chi guarda. Si mostra intero oppure tagliato a destra e in basso.</span></li>
-   <li><span>Mai</span><span>Ingrandire o entrare nell’ovale: non è il cuore del simbolo.</span></li>
-   <li><span>Colori</span><span>Prugna o avorio in tinta piena; in grana anche oliva e lavanda.</span></li>
-   <li><span>Respiro</span><span>Nel sito si raccoglie e si disperde in un ciclo lento di 10 secondi.</span></li>
-  </ul>
- </div>
-
- <div class="blk rv"><span class="sm">Posizione di copertina</span>
-  <div class="grid g2" style="align-items:start">
-   <figure><div class="cell pc-demo misure" id="pcDemo"><svg class="pk" viewBox="0 0 107.65 114.72" aria-hidden="true"><use href="#pk"/></svg><div class="g" aria-hidden="true"><i class="v"></i><i class="h"></i><span style="left:calc(45.25% + 8px);top:calc(6.7% + 8px)">45,25% · 6,7%</span><span style="right:10px;bottom:10px">larghezza 65% · opacità 10%</span></div><p class="tx">Prima di tutto, <i>respira</i></p></div><figcaption>Sempre <b style="display:inline">tagliato a destra e in basso</b>, tono su tono, dentro un contenitore che nasconde ciò che esce.</figcaption></figure>
-   <div>
-    <div class="toggle" role="group" aria-label="Fondo della prova"><button type="button" data-fondo="prugna" aria-pressed="true">Prugna</button><button type="button" data-fondo="avorio" aria-pressed="false">Avorio</button><button type="button" data-fondo="lavanda" aria-pressed="false">Lavanda</button><button type="button" data-fondo="oliva" aria-pressed="false">Oliva</button></div>
-    <ul class="rules" style="margin-top:28px">
-     <li><span>Sinistra</span><span>45,25%</span></li>
-     <li><span>Alto</span><span>6,7%</span></li>
-     <li><span>Larghezza</span><span>65%</span></li>
-     <li><span>Opacità</span><span>10%, stesso colore del testo. In grana può salire.</span></li>
-     <li><span>CSS</span><span style="font-size:13px;word-break:break-all">.pc{position:absolute;left:45.25%;top:6.7%;width:65%;opacity:.1}</span></li>
+<section class="cap f-prugna" id="pittogramma" data-nav="pittogramma">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">02</p><h2>Il <i>pittogramma</i></h2><p>La figura che abbraccia, presa dalla i del logo. In grana respira: si raccoglie quando inspiri, si disperde quando espiri. Tieni premuto per respirare con lui.</p></header>
+  <div class="tav rv">
+   <button class="pk-stage" type="button" id="pkStage" aria-label="Il pittogramma in grana: tieni premuto per inspirare, lascia per espirare"><canvas></canvas></button>
+   <div class="pan">
+    <div><p class="sm" style="margin-bottom:10px">Posizione di copertina</p>
+     <div class="pc-demo"><svg class="pk" viewBox="0 0 107.65 114.72" aria-hidden="true"><use href="#pk"/></svg><i class="v"></i><i class="h"></i><span class="m" style="left:calc(45.25% + 6px);top:calc(6.7% + 6px)">45,25% · 6,7%</span><span class="m" style="right:8px;bottom:8px">largo 65% · opacità 10%</span><p class="tx">Prima di tutto, <i>respira</i></p></div></div>
+    <div class="toggle" id="pkFondi" role="group" aria-label="Fondo del capitolo"><button type="button" data-f="prugna" aria-pressed="true"><span>Prugna</span></button><button type="button" data-f="avorio" aria-pressed="false"><span>Avorio</span></button><button type="button" data-f="lavanda" aria-pressed="false"><span>Lavanda</span></button><button type="button" data-f="oliva" aria-pressed="false"><span>Oliva</span></button></div>
+    <ul class="rules">
+     <li><span>Taglio</span><span>Sempre tagliato a destra e in basso, tono su tono.</span></li>
+     <li><span>Mai</span><span>Entrare nell’ovale: il cuore del simbolo è l’abbraccio.</span></li>
+     <li><span>In grana</span><span>Può superare il 10%; circa un pallino su cinque è oliva.</span></li>
     </ul>
-    <div class="blk" style="margin-top:40px"><span class="sm">Favicon</span>
-     <div class="fav"><span class="on-avorio" style="width:64px;height:64px"><img src="favicon-32.png" alt="Favicon prugna"></span><span class="on-scura" style="width:64px;height:64px"><img src="favicon-32-avorio.png" alt="Favicon avorio"></span><p class="note mut" style="max-width:28ch">Il simbolo un po’ ispessito: prugna con il tema chiaro, avorio con quello scuro.</p></div>
-    </div>
+    <div class="fav"><span class="f-avorio"><img src="favicon-32.png" alt="Favicon prugna"></span><span class="f-scura"><img src="favicon-32-avorio.png" alt="Favicon avorio"></span><p class="note mut">Favicon: il simbolo appena ispessito.</p></div>
    </div>
   </div>
  </div>
-</div></section>
+</section>
 
 <!-- 03 colori -->
-<section class="cap" id="colori"><div class="wrap">
- <div class="head rv"><p class="sm n">03</p><h2>I <i>colori</i></h2><p>Quattro colori del brand e due di servizio, ricavati da questi. Niente altri colori, niente argilla. Tocca un colore per copiare il codice.</p></div>
- <div class="grid g4 rv" id="palette">
-  <button class="sw on-prugna" type="button" data-hex="#3E2A3D"><span class="cp">Copia</span><span class="nm">Prugna</span><span class="cd">#3E2A3D<br>RGB 62 42 61<br>Testo, fondi scuri</span></button>
-  <button class="sw on-avorio" type="button" data-hex="#EEE6DA"><span class="cp">Copia</span><span class="nm">Avorio</span><span class="cd">#EEE6DA<br>RGB 238 230 218<br>Fondi chiari, testo su scuro</span></button>
-  <button class="sw on-oliva" type="button" data-hex="#7D8466"><span class="cp">Copia</span><span class="nm">Oliva</span><span class="cd">#7D8466<br>RGB 125 132 102<br>Fondi colore, accenti</span></button>
-  <button class="sw on-lavanda" type="button" data-hex="#B4A9B8"><span class="cp">Copia</span><span class="nm">Lavanda</span><span class="cd">#B4A9B8<br>RGB 180 169 184<br>Fondi colore, buono regalo</span></button>
- </div>
- <div class="blk rv"><span class="sm">Colori di servizio</span>
-  <div class="grid g2 servizio">
-   <button class="sw on-scura" type="button" data-hex="#2E2026"><span class="cp">Copia</span><span class="nm">Scura</span><span class="cd">#2E2026 · RGB 46 32 38 · testata e footer</span></button>
-   <button class="sw on-carta" type="button" data-hex="#F6F2EC"><span class="cp">Copia</span><span class="nm">Carta</span><span class="cd">#F6F2EC · RGB 246 242 236 · fondi chiari</span></button>
+<section class="cap f-carta" id="colori" data-nav="colori">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">03</p><h2>I <i>colori</i></h2><p>Quattro colori del brand e due di servizio. Niente altri colori. Tocca un colore per vederlo e copiarne il codice.</p></header>
+  <div class="bands rv" id="bands"></div>
+  <div class="col2 rv">
+   <div><p class="sm">Proporzioni</p>
+    <div class="prop" aria-label="Proporzioni indicative"><span class="f-carta" style="flex:40">Carta 40</span><span class="f-avorio" style="flex:25">Avorio 25</span><span class="f-prugna" style="flex:20">Prugna 20</span><span class="f-lavanda" style="flex:8">8</span><span class="f-oliva" style="flex:7">7</span></div>
+    <p class="note mut">Molto chiaro, poco scuro, pochissimo colore. L’oliva è un accento: bottoni al passaggio, pallini, cursore.</p></div>
+   <div><p class="sm">Prova un abbinamento</p>
+    <div class="prova-col">
+     <div class="sc"><div id="scF"><span class="sm">Fondo</span></div><div id="scT"><span class="sm">Testo</span></div></div>
+     <div class="anteprima" id="antep"><b>Prima di tutto, <i>respira</i></b><span class="ver" id="verd" aria-live="polite"></span></div>
+    </div></div>
   </div>
  </div>
- <div class="blk rv"><span class="sm">Proporzioni</span>
-  <div class="prop" aria-label="Proporzioni indicative dei colori"><span class="on-carta" style="flex:40">Carta 40</span><span class="on-avorio" style="flex:25">Avorio 25</span><span class="on-prugna" style="flex:20">Prugna 20</span><span class="on-lavanda" style="flex:8">8</span><span class="on-oliva" style="flex:7">7</span></div>
-  <p class="note mut" style="margin-top:12px">Molto chiaro, poco scuro, pochissimo colore. L’oliva è un accento: bottoni al passaggio, pallini, cursore.</p>
- </div>
- <div class="blk rv"><span class="sm">Abbinamenti</span>
-  <div class="combo">
-   <div class="on-carta"><b>Prima di tutto, <i>respira</i></b>prugna su carta</div>
-   <div class="on-avorio"><b>Prima di tutto, <i>respira</i></b>prugna su avorio</div>
-   <div class="on-prugna"><b>Prima di tutto, <i>respira</i></b>avorio su prugna</div>
-   <div class="on-scura"><b>Prima di tutto, <i>respira</i></b>avorio su scura</div>
-   <div class="on-lavanda"><b>Prima di tutto, <i>respira</i></b>prugna su lavanda</div>
-   <div class="on-oliva"><b>Prima di tutto, <i>respira</i></b>avorio su oliva, testi grandi</div>
-  </div>
- </div>
-</div></section>
+</section>
 
 <!-- 04 tipografia -->
-<section class="cap" id="tipografia"><div class="wrap">
- <div class="head rv"><p class="sm n">04</p><h2>La <i>tipografia</i></h2><p>Un solo carattere, Raleway, solo senza grazie. Il tondo è leggero; il corsivo, un peso più pieno, è l’accento e cade in genere sulla seconda parte della frase.</p></div>
- <p class="spec rv">Prima di tutto, <i>respira</i></p>
- <div class="pesi rv">
-  <div><p class="sm">Tondo · ExtraLight 200</p><p class="a" style="font-weight:200">Aa</p><p class="note">Titoli e numeri grandi.</p></div>
-  <div><p class="sm">Tondo · Light 300</p><p class="a" style="font-weight:300">Aa</p><p class="note">Testo, etichette, sottotitoli.</p></div>
-  <div><p class="sm">Corsivo · Regular 400</p><p class="a"><i>Aa</i></p><p class="note">L’accento: la seconda parte dei titoli.</p></div>
- </div>
-
- <div class="blk rv"><span class="sm">Gerarchia</span>
-  <ol class="scala">
-   <li><span class="m">Titolo grande<br>200 + <i>400</i> · interlinea 1 · −0,045 em</span><span style="font-size:clamp(40px,5vw,72px);font-weight:200;letter-spacing:-.045em;line-height:1">Scegli <i>il tuo trattamento</i></span></li>
-   <li><span class="m">Titolo medio<br>200 + <i>400</i> · interlinea 1</span><span style="font-size:clamp(28px,3vw,38px);font-weight:200;letter-spacing:-.03em;line-height:1">Quando <i>ci vediamo?</i></span></li>
-   <li><span class="m">Testo<br>300 · 16–17 px · interlinea 1,6</span><span>Mind è un centro estetico e olistico. Massaggi, trattamenti olistici ed estetica, con calma.</span></li>
-   <li><span class="m">Etichetta<br>300 · 12 px · maiuscolo · +0,18 em</span><span class="sm">Centro estetico e olistico</span></li>
-  </ol>
- </div>
-
- <div class="blk rv"><span class="sm">Gli a capo</span>
-  <div class="acapo">
-   <div class="on-avorio"><span class="sm">Sì</span>un momento<br><i>solo per te</i></div>
-   <div class="on-carta" style="box-shadow:inset 0 0 0 1px var(--line);opacity:.6"><span class="sm">No</span>un momento solo<br><i>per te</i></div>
+<section class="cap f-avorio" id="tipografia" data-nav="tipografia">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">04</p><h2>La <i>tipografia</i></h2><p>Un solo carattere, Raleway, senza grazie. Il tondo è leggero; il corsivo, un peso più pieno, è l’accento sulla seconda parte della frase.</p></header>
+  <div class="tav rv" style="align-items:start">
+   <div>
+    <p class="spec" id="spec" aria-live="polite"></p>
+    <div class="campi"><input id="t1" value="Prima di tutto," aria-label="Prima parte, in tondo"><input id="t2" value="respira" aria-label="Seconda parte, in corsivo"></div>
+   </div>
+   <div class="pan">
+    <div class="scala" id="scala" role="group" aria-label="Gerarchia">
+     <button type="button" data-s="" aria-pressed="true"><span class="k">Titolo grande</span><span class="m">200 + corsivo 400 · −0,05 em</span></button>
+     <button type="button" data-s="medio" aria-pressed="false"><span class="k">Titolo medio</span><span class="m">200 + corsivo 400 · −0,03 em</span></button>
+     <button type="button" data-s="testo" aria-pressed="false"><span class="k">Testo</span><span class="m">300 · 16–18 px · interlinea 1,6</span></button>
+     <button type="button" data-s="etich" aria-pressed="false"><span class="k">Etichetta</span><span class="m">300 · 12 px · maiuscolo · +0,18 em</span></button>
+    </div>
+    <div class="pesi"><div><span class="a" style="font-weight:200">Aa</span>ExtraLight 200<br>titoli</div><div><span class="a" style="font-weight:300">Aa</span>Light 300<br>testo</div><div><span class="a"><i>Aa</i></span>Corsivo 400<br>accento</div></div>
+    <div class="acapo"><div><span class="sm">Sì</span>un momento<br><i>solo per te</i></div><div class="x"><span class="sm">No</span>un momento solo<br><i>per te</i></div></div>
+   </div>
   </div>
-  <p class="note mut" style="margin-top:12px">Si va a capo dove la frase respira, con il corsivo che parte su una riga nuova.</p>
  </div>
-
- <div class="blk rv prova"><span class="sm">Prova un titolo</span>
-  <div class="campo"><input id="t1" value="Regala" aria-label="Prima parte, in tondo"><input id="t2" value="un respiro" aria-label="Seconda parte, in corsivo"></div>
-  <p class="out" id="tOut" aria-live="polite"></p>
- </div>
-</div></section>
+</section>
 
 <!-- 05 icone -->
-<section class="cap" id="icone"><div class="wrap">
- <div class="head rv"><p class="sm n">05</p><h2>Le <i>icone</i></h2><p>Sedici icone disegnate a mano, con lo stesso tratto del logo. Si usano solo i tracciati originali, mai ricalcolati o ridisegnati. Tocca un’icona per scaricarla.</p></div>
- <div class="rv"><div class="toggle" role="group" aria-label="Fondo delle icone"><button type="button" data-ico="chiaro" aria-pressed="true">Prugna su carta</button><button type="button" data-ico="scuro" aria-pressed="false">Avorio su prugna</button></div></div>
- <div class="icone rv" id="griglia" style="margin-top:24px"></div>
- <div class="blk rv"><span class="sm">Misure</span>
-  <div class="grid g2" style="align-items:center;gap:40px">
-   <div class="dim" id="dim"></div>
-   <ul class="rules">
-    <li><span>Griglia</span><span>Ogni icona sta in un quadrato di 72 × 72, centrata otticamente.</span></li>
-    <li><span>Minimo</span><span>24 px a schermo, 6 mm in stampa.</span></li>
-    <li><span>Colore</span><span>Una sola tinta: prugna o avorio. Mai riempite o con contorni aggiunti.</span></li>
-   </ul>
+<section class="cap f-carta" id="icone" data-nav="icone">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">05</p><h2>Le <i>icone</i></h2><p>Sedici icone disegnate a mano, con lo stesso tratto del logo. Solo i tracciati originali, mai ridisegnati. Scegline una: la grana la disegna.</p></header>
+  <div class="tav rv">
+   <div>
+    <div class="ico-stage" id="icoStage"><canvas></canvas></div>
+    <div class="ico-info"><div><h3 id="icoNome">abbraccio</h3><p id="icoUso" class="mut">Il simbolo; I.A.M.</p></div><div class="btns"><a class="btn" id="icoP" href="scarica/icone-prugna/pittogramma.svg" download>SVG prugna</a><a class="btn" id="icoA" href="scarica/icone-avorio/pittogramma.svg" download>SVG avorio</a></div></div>
+   </div>
+   <div class="pan">
+    <div class="toggle" id="icoFondi" role="group" aria-label="Fondo del capitolo"><button type="button" data-f="carta" aria-pressed="true"><span>Prugna su carta</span></button><button type="button" data-f="prugna" aria-pressed="false"><span>Avorio su prugna</span></button></div>
+    <div class="griglia" id="griglia" role="group" aria-label="Le sedici icone"></div>
+    <ul class="rules">
+     <li><span>Griglia</span><span>Quadrato di 72 × 72, centrate otticamente.</span></li>
+     <li><span>Minimo</span><span>24 px a schermo, 6 mm in stampa. Una sola tinta.</span></li>
+    </ul>
+   </div>
   </div>
  </div>
-</div></section>
+</section>
 
 <!-- 06 grana -->
-<section class="cap" id="grana"><div class="wrap">
- <div class="head rv"><p class="sm n">06</p><h2>La <i>grana</i></h2><p>Polvere finissima, tono su tono, fatta di pallini tondi. Il pittogramma si dissolve in grani, le foto nascono dalla grana, i fondi hanno sfumature polverose. Mai effetto sabbia.</p></div>
- <div class="grid g3 rv">
-  <figure><div class="cell gr-tav on-avorio"><canvas class="st" id="cvG1"></canvas><span class="sm lab">Il simbolo</span></div><figcaption><b>Il pittogramma in grana</b>Può superare il 10% di opacità; nel sito circa un pallino su cinque è oliva.</figcaption></figure>
-  <figure><div class="cell gr-tav on-scura"><canvas class="st" id="cvG2"></canvas><span class="sm lab">Il logo</span></div><figcaption><b>Il logo che si dissolve</b>Solo nel footer e sul retro del buono, tagliato dal bordo.</figcaption></figure>
-  <figure><div class="cell gr-tav on-avorio gr gr-fondo"><span class="sm lab">Il fondo</span></div><figcaption><b>Il fondo polveroso</b>Velo di grana tono su tono, più denso in un angolo; anche in lavanda.</figcaption></figure>
- </div>
- <div class="blk rv"><span class="sm">Regole</span>
-  <ul class="sino">
-   <li><p>Pallini tondi, piccoli, tono su tono.</p><p>Sabbia, crema su pelle, intonaco e texture realistiche.</p></li>
-   <li><p>I tracciati restano gli originali: la grana segue la loro forma.</p><p>Simboli ridisegnati per adattarli all’effetto.</p></li>
-   <li><p>Incisione o rilievo a secco solo in stampa: biglietto da visita, buono.</p><p>Rilievi finti o ombre sullo schermo.</p></li>
-  </ul>
- </div>
-</div></section>
-
-<!-- 07 fotografia -->
-<section class="cap" id="fotografia"><div class="wrap">
- <div class="head rv"><p class="sm n">07</p><h2>La <i>fotografia</i></h2><p>Gesti, mani, pelle, luce morbida. Tutte le foto sono ricolorate nello stesso tono prugna-seppia: desaturato, caldo, coordinato con la palette.</p></div>
- <div class="foto rv">
-  <div class="ba" id="ba"><img src="img/spalla-originale.jpg" alt="La foto originale, a colori"><img class="dopo" src="img/spalla.jpg" alt="La stessa foto ricolorata nel tono di Mind"><span class="sm lb p">Originale</span><span class="sm lb d">Mind</span><span class="bar" aria-hidden="true"><span>‹ ›</span></span><input type="range" min="0" max="100" value="50" aria-label="Confronta originale e versione Mind"></div>
-  <div>
-   <h3>Prima <i>e dopo</i></h3>
-   <p>Trascina per confrontare. Il colore viene portato verso le medie delle foto già approvate, poi quasi tutto spento e spostato sulla tinta prugna.</p>
-   <div class="ricetta">
-    <div class="on-avorio"><b>Lab</b>trasferimento colore</div>
-    <div class="on-lavanda"><b>18%</b>crominanza che resta</div>
-    <div class="on-prugna"><b>Prugna</b>tinta di riferimento</div>
+<section class="cap f-avorio" id="grana" data-nav="grana">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">06</p><h2>La <i>grana</i></h2><p>Polvere finissima, tono su tono, fatta di pallini tondi. Le forme si dissolvono in grani verso il basso a destra. Prova a regolarla.</p></header>
+  <div class="tav rv">
+   <div class="gr-stage"><canvas class="st" id="cvGr"></canvas></div>
+   <div class="pan">
+    <div class="ctrl">
+     <div class="toggle" id="grSogg" role="group" aria-label="Forma"><button type="button" data-g="pk" aria-pressed="true"><span>Simbolo</span></button><button type="button" data-g="lk" aria-pressed="false"><span>Logo</span></button><button type="button" data-g="regalo" aria-pressed="false"><span>Icona</span></button></div>
+     <div class="toggle" id="grCol" role="group" aria-label="Colore dei grani"><button type="button" data-c="prugna" aria-pressed="true"><span>Prugna</span></button><button type="button" data-c="oliva" aria-pressed="false"><span>Oliva</span></button><button type="button" data-c="lavanda" aria-pressed="false"><span>Lavanda</span></button></div>
+     <label>Dissolvenza<input type="range" id="grFade" min="0.2" max="0.9" step="0.01" value="0.72"></label>
+     <label>Grani<input type="range" id="grDot" min="0.45" max="1.2" step="0.01" value="0.75"></label>
+    </div>
+    <ul class="sino">
+     <li><b>Sì</b><p>Pallini tondi, piccoli, tono su tono. I tracciati restano gli originali.</p></li>
+     <li><b>Sì</b><p>Fondi con un velo polveroso, più denso in un angolo.</p></li>
+     <li class="n"><b>No</b><p>Sabbia, crema su pelle, intonaco, texture realistiche.</p></li>
+     <li class="n"><b>No</b><p>Rilievi finti sullo schermo: incisione e rilievo a secco solo in stampa.</p></li>
+    </ul>
    </div>
-   <ul class="rules" style="margin-top:28px">
-    <li><span>Soggetti</span><span>Dettagli di gesti e trattamenti; niente pose da catalogo.</span></li>
-    <li><span>Dove</span><span>Mai dentro il listino prezzi.</span></li>
-    <li><span>Originali</span><span>Restano intatti nella cartella Immagini; si lavora su copie.</span></li>
-   </ul>
   </div>
  </div>
- <div class="blk rv"><span class="sm">La serie</span>
-  <div class="grid g3"><figure class="cell"><img src="img/olio.jpg" alt="Olio caldo versato sulla schiena" loading="lazy" style="aspect-ratio:2/3;object-fit:cover;width:100%"></figure><figure class="cell"><img src="img/mani-calde.jpg" alt="Mani calde durante un massaggio" loading="lazy" style="aspect-ratio:2/3;object-fit:cover;width:100%"></figure><figure class="cell"><img src="img/viso.jpg" alt="Trattamento al viso" loading="lazy" style="aspect-ratio:2/3;object-fit:cover;width:100%"></figure></div>
+</section>
+
+<!-- 07 fotografia -->
+<section class="cap f-scura" id="fotografia" data-nav="fotografia">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">07</p><h2>La <i>fotografia</i></h2><p>Gesti, mani, pelle, luce morbida. Tutte le foto sono ricolorate nello stesso tono prugna-seppia: desaturato, caldo, coordinato.</p></header>
+  <div class="tav inv rv">
+   <div class="ba" id="ba"><img src="img/spalla-originale.jpg" alt="La foto originale, a colori"><img class="dopo" src="img/spalla.jpg" alt="La stessa foto ricolorata nel tono di Mind"><span class="sm lb p">Originale</span><span class="sm lb d">Mind</span><span class="bar" aria-hidden="true"><span>‹ ›</span></span><input type="range" min="0" max="100" value="50" aria-label="Confronta originale e versione Mind"></div>
+   <div class="pan">
+    <h3>Trascina <i>e confronta</i></h3>
+    <p class="note">Il colore viene portato verso le medie delle foto già approvate, poi quasi tutto spento e spostato sulla tinta prugna.</p>
+    <div class="ricetta"><div><b>Lab</b>trasferimento colore</div><div><b>18%</b>crominanza che resta</div><div><b>Prugna</b>tinta di riferimento</div></div>
+    <ul class="rules">
+     <li><span>Soggetti</span><span>Dettagli di gesti e trattamenti.</span></li>
+     <li><span>Dove</span><span>Mai dentro il listino prezzi.</span></li>
+     <li><span>Originali</span><span>Restano intatti; si lavora su copie.</span></li>
+    </ul>
+    <div class="serie"><img src="img/olio.jpg" alt="Olio caldo versato sulla schiena" loading="lazy"><img src="img/mani-calde.jpg" alt="Mani calde durante un massaggio" loading="lazy"><img src="img/viso.jpg" alt="Trattamento al viso" loading="lazy"></div>
+   </div>
+  </div>
  </div>
-</div></section>
+</section>
 
 <!-- 08 tono di voce -->
-<section class="cap" id="voce"><div class="wrap">
- <div class="head rv"><p class="sm n">08</p><h2>Il tono <i>di voce</i></h2><p>Mind parla come chi ti accoglie: a voce bassa, senza fretta. Si dà del tu. Parla sempre il centro, mai una persona con il suo nome.</p></div>
- <div class="voce rv">
-  <div class="on-avorio"><p>Caldo, <i>mai sdolcinato</i></p><p class="note">Vicino, accogliente, con parole del corpo e del tempo.</p></div>
-  <div class="on-lavanda"><p>Semplice, <i>mai tecnico</i></p><p class="note">Frasi brevi, parole di tutti i giorni. Niente parole new age esagerate.</p></div>
-  <div class="on-prugna"><p>Lento, <i>mai urgente</i></p><p class="note">Niente punti esclamativi, offerte a tempo o maiuscole gridate.</p></div>
+<section class="cap f-lavanda" id="voce" data-nav="voce">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">08</p><h2>Il tono <i>di voce</i></h2><p>Mind parla come chi ti accoglie: a voce bassa, senza fretta. Si dà del tu. Parla sempre il centro, mai una persona con il suo nome.</p></header>
+  <div class="tav inv rv" style="align-items:start">
+   <div class="pan">
+    <div class="pilastri">
+     <div><p>Caldo, <i>mai sdolcinato</i></p><p>Vicino, accogliente, parole del corpo e del tempo.</p></div>
+     <div><p>Semplice, <i>mai tecnico</i></p><p>Frasi brevi, niente parole new age esagerate.</p></div>
+     <div><p>Lento, <i>mai urgente</i></p><p>Niente esclamativi, offerte a tempo, maiuscole gridate.</p></div>
+    </div>
+    <ul class="rules">
+     <li><span>Mind</span><span>Con la M maiuscola nel testo; il logo resta minuscolo.</span></li>
+     <li><span>Contatti</span><span>Senza parentesi e senza @: 333 444 5566 · info@mind.it · instagram mind.centro</span></li>
+     <li><span>Domande</span><span>Sempre con risposte da scegliere.</span></li>
+    </ul>
+    <p class="payoff">Abbraccia <i>il tuo equilibrio</i></p>
+   </div>
+   <div class="pan">
+    <p class="sm">Tocca una frase: si riscrive nel tono di Mind</p>
+    <div class="riscrivi" id="riscrivi">
+     <button type="button" aria-pressed="false"><span class="no">Attiva subito la tua energia cosmica interiore!</span><span class="si">Prima di tutto, <i>respira</i>.</span><small>No</small></button>
+     <button type="button" aria-pressed="false"><span class="no">Scopri la nostra offerta esclusiva di servizi premium.</span><span class="si">Scegli <i>il tuo trattamento</i>.</span><small>No</small></button>
+     <button type="button" aria-pressed="false"><span class="no">Acquista ora la gift card!!</span><span class="si">Regala <i>un respiro</i>.</span><small>No</small></button>
+     <button type="button" aria-pressed="false"><span class="no">MIND è il nuovo spazio benessere di [nome della titolare].</span><span class="si">Mind è un centro estetico e olistico.</span><small>No</small></button>
+     <button type="button" aria-pressed="false"><span class="no">(Tel. 333.444.5566) · IG: @mind.centro</span><span class="si">333 444 5566 · instagram mind.centro</span><small>No</small></button>
+    </div>
+    <div class="domanda"><span>Sei qui, <i>oggi?</i></span><span class="toggle" id="domanda" role="group" aria-label="Risposta"><button type="button" data-r="Bene. Allora prenditi un respiro." aria-pressed="false"><span>sì</span></button><button type="button" data-r="Va bene così. Ti aspettiamo quando vuoi." aria-pressed="false"><span>non ancora</span></button></span><span class="ris" id="ris" aria-live="polite"></span></div>
+   </div>
+  </div>
  </div>
- <div class="blk rv"><span class="sm">Così sì, così no</span>
-  <ul class="sino">
-   <li><p>Prima di tutto, <i>respira</i>.</p><p>Attiva subito la tua energia cosmica interiore!</p></li>
-   <li><p>Scegli <i>il tuo trattamento</i>.</p><p>Scopri la nostra offerta esclusiva di servizi premium.</p></li>
-   <li><p>Regala <i>un respiro</i>.</p><p>Acquista ora la gift card!!</p></li>
-   <li><p>Mind è un centro estetico e olistico.</p><p>MIND è il nuovo spazio di benessere di [nome della titolare].</p></li>
-   <li><p>333 444 5566 · info@mind.it · instagram mind.centro</p><p>(Tel. 333.444.5566) · IG: @mind.centro</p></li>
-  </ul>
- </div>
- <div class="blk rv"><span class="sm">Regole di scrittura</span>
-  <ul class="rules">
-   <li><span>Mind</span><span>Sempre con la M maiuscola nel testo corrente; il logo resta in minuscolo.</span></li>
-   <li><span>Nomi</span><span>Mai nomi di persona: parla il centro.</span></li>
-   <li><span>Contatti</span><span>Senza parentesi e senza @.</span></li>
-   <li><span>Titoli</span><span>Tondo + corsivo, con l’accento sulla seconda parte.</span></li>
-   <li><span>Domande</span><span>Sempre con risposte da scegliere: “Sei qui, oggi? <i>sì / non ancora</i>”.</span></li>
-  </ul>
- </div>
- <div class="blk rv"><span class="sm">Payoff</span><p class="payoff">Abbraccia <i>il tuo equilibrio</i></p></div>
-</div></section>
+</section>
 
-<!-- 09 applicazioni -->
-<section class="cap" id="applicazioni"><div class="wrap">
- <div class="head rv"><p class="sm n">09</p><h2>Le <i>applicazioni</i></h2><p>Qualche esempio di come le regole lavorano insieme: carta, schermo, social.</p></div>
- <div class="app">
-  <figure class="w rv"><div class="tav buono-wrap"><div class="buono"><canvas id="cvBuono"></canvas><span class="sm">Buono regalo</span><span class="tt">un momento<br><i>solo per te</i></span><span class="f">Mind · centro estetico e olistico</span></div></div><figcaption><b>Buono regalo</b>Avorio, pittogramma in grana tagliato dal bordo, su fondo lavanda.</figcaption></figure>
-  <figure class="n rv"><div class="tav coppia"><div class="bv"><img src="img/incisione-prugna.jpg" alt="" loading="lazy"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg><span class="tl">Centro estetico e olistico</span></div><div class="bv chiaro"><img src="img/rilievo-avorio.jpg" alt="" loading="lazy"><span class="tl" style="left:auto;right:8%;bottom:12%">333 444 5566 · info@mind.it</span></div></div><figcaption><b>Biglietto da visita</b>Incisione a secco del pittogramma: prugna sul fronte, avorio sul retro.</figcaption></figure>
-  <figure class="rv" style="grid-column:1/-1"><div class="tav ig-row">
-   <div class="ig on-avorio"><canvas id="cvIg"></canvas><span class="sm"><span>mind.centro</span><span>01</span></span><p class="tt">Prima di tutto,<i>respira</i></p></div>
-   <div class="ig foto-ig"><span class="sm"><span>mind.centro</span><span>02</span></span><p class="tt">un momento<i>solo per te</i></p></div>
-   <div class="ig on-lavanda gr" style="--gc:var(--avorio)"><span class="sm"><span>mind.centro</span><span>03</span></span><span class="ico" data-icon="regalo"></span><p class="tt">Regala<i>un respiro</i></p></div>
-  </div><figcaption><b>Post Instagram</b>Grafica e foto si alternano; testi corti, etichette piccole agli angoli.</figcaption></figure>
-  <figure class="w rv"><a class="sito-link tav" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener"><img src="img/anteprima.jpg" alt="Anteprima di condivisione del sito Mind" loading="lazy"></a><figcaption><b>Anteprima di condivisione e sito</b>Quella che compare su WhatsApp e sui social. Tocca per aprire il sito.</figcaption></figure>
-  <figure class="n rv"><div class="tav on-scura" style="aspect-ratio:1200/630;display:flex;flex-direction:column;justify-content:space-between;padding:6%;position:relative;overflow:hidden"><canvas class="st" id="cvFoot"></canvas><span class="sm" style="position:relative">Centro estetico e olistico</span><span style="position:relative;font-size:13px;line-height:1.7">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></div><figcaption><b>Footer e retro del buono</b>Fondo scuro, maiuscoletto a sinistra, contatti senza titolo, logo in polvere.</figcaption></figure>
+<!-- 09 applicazioni: stampa -->
+<section class="cap f-lavanda" id="applicazioni" data-nav="applicazioni">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">09</p><h2>Le <i>applicazioni</i></h2><p>La carta: buono regalo e biglietto da visita. Toccali per girarli.</p></header>
+  <div class="stampa rv">
+   <figure><button class="flip buono" type="button" id="buono" aria-pressed="false" aria-label="Buono regalo: tocca per girarlo"><span class="flip-in"><span class="face"><canvas id="cvBuono"></canvas><span class="s1">Buono regalo</span><span class="tt">un momento<i>solo per te</i></span><span class="ff">Mind · centro estetico e olistico</span></span><span class="face back"><canvas id="cvBuonoR"></canvas><span class="s1">Centro estetico e olistico</span><span class="ct">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></span></span></button><figcaption><b>Buono regalo</b>Avorio con il pittogramma in grana; retro scuro con il logo in polvere.</figcaption></figure>
+   <figure><button class="flip bv" type="button" id="bv" aria-pressed="false" aria-label="Biglietto da visita: tocca per girarlo"><span class="flip-in"><span class="face"><img src="img/incisione-prugna.jpg" alt=""><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg><span class="tl">Centro estetico e olistico</span></span><span class="face back"><img src="img/rilievo-avorio.jpg" alt=""><span class="tl">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></span></span></button><figcaption><b>Biglietto da visita</b>Incisione a secco del pittogramma: prugna sul fronte, avorio sul retro.</figcaption></figure>
+  </div>
  </div>
-</div></section>
+</section>
+
+<!-- 09 applicazioni: social -->
+<section class="cap f-carta" id="social" data-nav="applicazioni">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">09 · social</p><h2>Il <i>feed</i></h2><p>La grana è in ogni post e disegna ciò che racconta: il respiro, un trattamento, un regalo, il centro. Scegli un tema: i suoi post si accendono e i grani si raccolgono.</p></header>
+  <div class="toggle filtri rv" id="filtri" role="group" aria-label="Tema dei post">
+   <button type="button" data-t="" aria-pressed="true"><span>Tutti</span></button><button type="button" data-t="respiro" aria-pressed="false"><span>Il respiro</span></button><button type="button" data-t="trattamenti" aria-pressed="false"><span>I trattamenti</span></button><button type="button" data-t="regali" aria-pressed="false"><span>I regali</span></button><button type="button" data-t="centro" aria-pressed="false"><span>Il centro</span></button>
+  </div>
+  <div class="feed rv" id="feed"></div>
+ </div>
+</section>
+
+<!-- 09 applicazioni: web -->
+<section class="cap f-carta" id="web" data-nav="applicazioni" style="min-height:auto">
+ <div class="wrap web rv">
+  <a class="img" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener"><img src="img/anteprima.jpg" alt="Anteprima di condivisione del sito Mind" loading="lazy"></a>
+  <div class="pan"><p class="sm">09 · web</p><h3>Il sito <i>e l’anteprima</i></h3><p class="note">L’anteprima che compare su WhatsApp e sui social: il logo al centro, il simbolo in pallini dietro. Il sito segue queste stesse regole.</p><div class="btns"><a class="btn" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">Apri il sito di Mind</a></div></div>
+ </div>
+</section>
 
 <!-- 10 scarica -->
-<section class="cap" id="scarica"><div class="wrap">
- <div class="head rv"><p class="sm n">10</p><h2><i>Scarica</i></h2><p>I file vettoriali originali, pronti da usare. Il pacchetto completo contiene logo, pittogramma e tutte le icone nelle due tinte.</p></div>
- <div class="dl rv">
-  <a class="on-carta" href="scarica/mind-logo-prugna.svg" download style="box-shadow:inset 0 0 0 1px var(--line)"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg><span>Logo prugna<small>SVG</small></span></a>
-  <a class="on-scura" href="scarica/mind-logo-avorio.svg" download><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg><span>Logo avorio<small>SVG</small></span></a>
-  <a class="on-avorio" href="scarica/mind-pittogramma-prugna.svg" download><svg class="pk" viewBox="0 0 107.65 114.72" aria-hidden="true"><use href="#pk"/></svg><span>Pittogramma prugna<small>SVG</small></span></a>
-  <a class="on-prugna" href="scarica/mind-pittogramma-avorio.svg" download><svg class="pk" viewBox="0 0 107.65 114.72" aria-hidden="true"><use href="#pk"/></svg><span>Pittogramma avorio<small>SVG</small></span></a>
-  <a class="on-lavanda" href="scarica/mind-brand.zip" download><span class="ics"><span data-icon="relax"></span><span data-icon="respiro"></span><span data-icon="regalo"></span></span><span>Pacchetto completo<small>ZIP · logo, pittogramma, 16 icone prugna e avorio</small></span></a>
+<section class="cap f-avorio" id="scarica" data-nav="scarica">
+ <div class="wrap">
+  <header class="head rv"><p class="sm n">10</p><h2><i>Scarica</i></h2><p>I file vettoriali originali, pronti da usare. Raleway è gratuito su Google Fonts.</p></header>
+  <ul class="dl rv">
+   <li><span class="pv"><svg class="lk" viewBox="0 0 354.5 151" aria-hidden="true"><use href="#lk"/></svg></span><div><h3>Logo</h3><p class="mut">SVG, prugna e avorio</p></div><div class="btns"><a class="btn" href="scarica/mind-logo-prugna.svg" download>Prugna</a><a class="btn" href="scarica/mind-logo-avorio.svg" download>Avorio</a></div></li>
+   <li><span class="pv"><svg class="pk" viewBox="0 0 107.65 114.72" aria-hidden="true"><use href="#pk"/></svg></span><div><h3>Pittogramma</h3><p class="mut">SVG, prugna e avorio</p></div><div class="btns"><a class="btn" href="scarica/mind-pittogramma-prugna.svg" download>Prugna</a><a class="btn" href="scarica/mind-pittogramma-avorio.svg" download>Avorio</a></div></li>
+   <li><span class="pv"><span class="ics"><span data-icon="relax"></span><span data-icon="regalo"></span></span></span><div><h3>Icone</h3><p class="mut">Una per una dal capitolo 05, o tutte nel pacchetto</p></div><div class="btns"><a class="btn" href="#icone">Vai alle icone</a></div></li>
+   <li><span class="pv"><span class="ics"><span data-icon="respiro"></span></span></span><div><h3>Pacchetto completo</h3><p class="mut">ZIP · logo, pittogramma, 16 icone prugna e avorio</p></div><div class="btns"><a class="btn" href="scarica/mind-brand.zip" download>Scarica lo zip</a></div></li>
+   <li><span class="pv sm">Aa</span><div><h3>Raleway</h3><p class="mut">200, 300 e corsivo 400</p></div><div class="btns"><a class="btn" href="https://fonts.google.com/specimen/Raleway" target="_blank" rel="noopener">Google Fonts</a></div></li>
+  </ul>
  </div>
- <p class="note mut rv" style="margin-top:28px">Raleway è gratuito su Google Fonts. Per dubbi su un uso non previsto qui, meglio chiedere prima di stampare.</p>
- <p class="rv" style="margin-top:20px"><a class="btn" href="https://fonts.google.com/specimen/Raleway" target="_blank" rel="noopener">Raleway su Google Fonts</a></p>
-</div></section>
+</section>
 
-<footer class="foot">
- <div class="r"><p class="sm">Mind · linee guida del brand</p><p>versione 1.0 · dicembre 2026<br><a href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">il sito di Mind</a></p></div>
- <div class="ld"><canvas class="st" id="cvLogo"></canvas></div>
+<footer class="foot f-scura gr">
+ <div class="r"><p class="sm">Mind · linee guida del brand</p><p>versione 1.1 · dicembre 2026 · <a href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">il sito di Mind</a></p></div>
+ <div class="sig"><canvas id="cvLogo"></canvas></div>
 </footer>
 </main>
 
-<script src="tracciati.js"></script><script src="icone.js"></script><script src="guida.js"></script>
+<script src="tracciati.js"></script><script src="icone.js"></script><script src="grani.js"></script><script src="guida.js"></script>
 </body></html>

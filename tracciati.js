@@ -16,5 +16,5 @@ function stipple(cv,o){function draw(){var W=cv.clientWidth,H=cv.clientHeight;if
   var g=sp*t*t+dot*.6,sx=Math.round(X+gs()*g),sy=Math.round(y+gs()*g);if(sx<0||sy<0||sx>=w||sy>=h||a[(sy*w+sx)*4+3]<128)continue;
   var jx=Math.round((rnd()-.5)*dot*.9),jy=Math.round((rnd()-.5)*dot*.9);for(var z=0;z<DK.length;z+=3){var yy=y+jy+DK[z+1],xx=X+jx+DK[z];if(yy<0||xx<0)continue;if(yy>=h||xx>=w)continue;var q=(yy*w+xx)*4;b[q]=col[0];b[q+1]=col[1];b[q+2]=col[2];b[q+3]=Math.max(b[q+3],DK[z+2])}}
  x.putImageData(im,0,0)}
- var to;new ResizeObserver(function(){clearTimeout(to);to=setTimeout(draw,cv.width===300?0:160)}).observe(cv)}
+ var to;new ResizeObserver(function(){clearTimeout(to);to=setTimeout(draw,cv.width===300?0:160)}).observe(cv);return draw}
 return{PK:PK,PKI:PKI,LK:LK,stipple:stipple}})();
