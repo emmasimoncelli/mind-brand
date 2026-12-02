@@ -256,16 +256,6 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 @media (max-width:860px){.web{grid-template-columns:1fr}}
 .web a.img{display:block;border-radius:4px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(46,32,38,.5)}
 
-/* 10 scarica */
-.dl{border-top:1px solid rgba(62,42,61,.2)}
-.dl li{display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(62,42,61,.2)}
-@media (max-width:640px){.dl li{grid-template-columns:72px 1fr}.dl li .btns{grid-column:1/-1}}
-.dl .pv{height:52px;display:flex;align-items:center}
-.dl .pv .lk{height:44px;width:auto}.dl .pv .pk{height:48px;width:auto}
-.dl .pv .ics{display:flex;gap:6px}.dl .pv .ics svg{width:34px;height:34px}
-.dl h3{font-size:24px;margin:0 0 2px}
-.dl p{font-size:14px}
-.dl .btn{min-height:40px;padding:0 18px;font-size:13px}
 
 /* footer: il logo in polvere, appena tagliato dal bordo come nel sito */
 .foot{position:relative;overflow:hidden;padding:0 var(--pad);--gc:var(--oliva);--gm:radial-gradient(60% 80% at 100% 100%,#000,transparent)}

@@ -110,7 +110,7 @@ var USO={abbraccio:'Il simbolo; I.A.M.',massaggio:'Thai stretching',olistico:'Ma
 var icoSec=$('#icone'),gr=$('#griglia'),scelto='abbraccio';
 var icoCampo=Grani.campo($('#icoStage canvas'),{n:innerWidth<760?1800:2800,col:HEX.prugna,col2:HEX.oliva,mix:.18,r:1.05,fade:.45,mossa:1.4}).icona(scelto,Grani.centro(.98));
 function mostra(k){icoCampo.icona(k,Grani.centro(.98))}
-function scegli(k){scelto=k;mostra(k);var f=FILE[k]||k;$('#icoNome').textContent=k;$('#icoUso').textContent=USO[k];$('#icoP').href='scarica/icone-prugna/'+f+'.svg';$('#icoA').href='scarica/icone-avorio/'+f+'.svg';$('#icoP').setAttribute('download','mind-'+f+'-prugna.svg');$('#icoA').setAttribute('download','mind-'+f+'-avorio.svg')}
+function scegli(k){scelto=k;mostra(k);var f=FILE[k]||k;$('#icoNome').textContent=k;$('#icoUso').textContent=USO[k];}
 ORD.forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===scelto);b.innerHTML=ico(k)+'<span>'+k+'</span>';gr.appendChild(b);
  if(HOVER){b.addEventListener('pointerenter',function(){mostra(k)});b.addEventListener('pointerleave',function(){mostra(scelto)})}});
 scelta(gr,function(b){scegli(ORD[$$('button',gr).indexOf(b)])});scegli(scelto);
