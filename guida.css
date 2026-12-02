@@ -333,7 +333,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .post .lista span.ok::before{background:currentColor}
 .post .scelta span{font-size:4.2cqw;padding:1.6cqw 4cqw;border:1px solid currentColor;border-radius:999px}
 .post canvas.st{opacity:var(--op,.42)}
-.post.foto canvas.st{--op:.6}
+.post.foto canvas.st{--op:.28}
 
 /* 09 biglietto e web */
 .img-web{display:block;border-radius:4px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(46,32,38,.5)}
