@@ -149,26 +149,27 @@ MIND.stipple($('#rl2'),{d:MIND.LK,vb:LKV,c:RGB.oliva,dot:.5,dens:.22,dir:[.1,1],
 /* 09 biglietto: si gira */
 $$('.flip').forEach(function(f){f.onclick=function(){var o=f.classList.toggle('on');f.setAttribute('aria-pressed',o)}});
 
-/* 09 social: feed fermo, tre per tre; in ogni post la grana disegna in grande ciò che racconta */
+/* 09 social: feed fermo, tre per tre, a scacchiera: grafica e foto si alternano.
+   In ogni post l'icona di ciò che racconta, in grana, molto grande e tagliata a destra e in basso, come il simbolo in copertina */
 var POST=[
  {f:'avorio',k:'pk',c:'prugna',tag:'Il respiro',h:'Prima di tutto,<i>respira</i>'},
  {foto:'img/olio.jpg',k:'olio',c:'avorio',tag:'Abhyanga',h:'Olio caldo,<i>mani lente</i>'},
- {f:'lavanda',k:'regalo',c:'prugna',tag:'Buono regalo',h:'Regala<i>un respiro</i>'},
  {f:'prugna',k:'massaggio',c:'avorio',tag:'Thai stretching',h:'Ritrova<i>spazio</i>',x:'<p class="mini">75 minuti, per chi sta molte ore seduto</p>'},
- {foto:'img/mani-calde.jpg',k:'abbraccio',c:'avorio',tag:'Buono regalo',h:'un momento<i>solo per te</i>'},
- {f:'oliva',k:'respiro',c:'avorio',tag:'Il respiro',h:'',x:'<p class="lista"><span class="ok">inspira</span><span>espira</span><span>ripeti</span></p>'},
- {f:'carta',k:'prenota',c:'prugna',tag:'Prenota',h:'Quando<i>ci vediamo?</i>',x:'<p class="mini">333 444 5566</p>'},
- {f:'scura',k:'lk',c:'lavanda',tag:'Mind',h:'Sei qui,<i>oggi?</i>',x:'<p class="scelta"><span>sì</span><span>non ancora</span></p>'},
- {foto:'img/viso.jpg',k:'viso',c:'avorio',tag:'Viso',h:'Distendi<i>lo sguardo</i>'}];
-function dove(k,v){if(k==='pk')return function(W,H){var s=W*1.02/PKV[2];return{x:W*.3,y:H*.06,s:s}};
- if(k==='lk')return function(W,H){var s=W*1.5/LKV[2];return{x:-W*.02,y:H*.2,s:s}};
- return function(W,H){var s=W*.98/v[2];return{x:W*.22-v[0]*s,y:H*.06-v[1]*s,s:s}}}
+ {foto:'img/mani-calde.jpg',k:'abbraccio',c:'avorio',tag:'Mind',h:'Abbraccia<i>il tuo equilibrio</i>'},
+ {f:'lavanda',k:'regalo',c:'prugna',tag:'Buono regalo',h:'Regala<i>un respiro</i>'},
+ {foto:'img/viso.jpg',k:'viso',c:'avorio',tag:'Viso',h:'Distendi<i>lo sguardo</i>'},
+ {f:'prugna',k:'respiro',c:'avorio',tag:'Respira con noi',h:'',x:'<p class="lista"><span class="ok">inspira</span><span>espira</span><span>ripeti</span></p>'},
+ {foto:'img/spalla.jpg',k:'relax',c:'avorio',tag:'Massaggio relax',h:'Lascia andare<i>le spalle</i>'},
+ {f:'carta',k:'prenota',c:'prugna',tag:'Prenota',h:'Quando<i>ci vediamo?</i>',x:'<p class="mini">333 444 5566</p>'}];
+/* il disegno vero dentro il quadrato dell'icona, per tagliarle tutte allo stesso modo */
+function bordi(d){var n='http://www.w3.org/2000/svg',sv=document.createElementNS(n,'svg'),pa=document.createElementNS(n,'path');sv.style.cssText='position:absolute;width:0;height:0;overflow:hidden';pa.setAttribute('d',d);sv.appendChild(pa);document.body.appendChild(sv);var b=pa.getBBox();sv.remove();return b}
+function angolo(b,v){return function(W,H){var s=W*1.12/Math.max(b.width,b.height);return{x:W*.4-(b.x-v[0])*s,y:H*.24-(b.y-v[1])*s,s:s}}}
 var feed=$('#feed');
 POST.forEach(function(p){var el=document.createElement('article');el.className='post'+(p.foto?' foto f-scura':' f-'+p.f);
  el.innerHTML=(p.foto?'<img src="'+p.foto+'" alt="" loading="lazy">':'')+'<canvas class="st" aria-hidden="true"></canvas><span class="tp"><span>mind.centro</span><span>'+p.tag+'</span></span><div>'+(p.h?'<p class="tt">'+p.h+'</p>':'')+(p.x||'')+'</div>';
  feed.appendChild(el);var d,v;
- if(p.k==='pk'){d=MIND.PK;v=PKV}else if(p.k==='lk'){d=MIND.LK;v=LKV}else{d=ICONE[p.k].d;v=ICONE[p.k].v.split(' ').map(Number)}
- MIND.stipple($('canvas',el),{d:d,vb:v,c:RGB[p.c],dot:p.k==='pk'||p.k==='lk'?.7:.55,fade:p.k==='pk'||p.k==='lk'?.5:.3,spread:p.k==='pk'||p.k==='lk'?.05:.025,place:dove(p.k,v)})});
+ if(p.k==='pk'){d=MIND.PK;v=PKV}else{d=ICONE[p.k].d;v=ICONE[p.k].v.split(' ').map(Number)}
+ MIND.stipple($('canvas',el),{d:d,vb:v,c:RGB[p.c],dot:.6,fade:.5,spread:.05,place:angolo(bordi(d),v)})});
 
 /* footer: il logo in polvere, intero e appena tagliato dal bordo, come nel sito */
 MIND.stipple($('#cvLogo'),{d:MIND.LK,vb:LKV,c:RGB.lavanda,dir:[.1,1],start:.15,fade:.55,spread:.03,place:function(W,H){return{x:0,y:0,s:W/LKV[2]}}});
