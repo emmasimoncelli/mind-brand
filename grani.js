@@ -24,13 +24,15 @@ function campo(cv,o){
   if(RM)draw()}
  /* dove deve andare ogni pallino: dentro la forma, spostato in fuori quando espira */
  function meta(p,i,t){var f=pts[i%pts.length],tx=b.x+f[0]*b.s,ty=b.y+f[1]*b.s;
-  if(o.breathe){var L=Math.max(vb[2],vb[3])*b.s,off=(1-s)*p.far*(o.amp||.55)*L;tx+=(Math.cos(p.a)*.7+.3)*off;ty+=(Math.sin(p.a)*.7+.5)*off}
+  if(o.breathe||o.apri){var L=Math.max(vb[2],vb[3])*b.s,off=(1-s)*p.far*(o.amp||.55)*L;tx+=(Math.cos(p.a)*.7+.3)*off;ty+=(Math.sin(p.a)*.7+.5)*off}
   var mo=o.mossa===undefined?1.2:o.mossa;return [tx+Math.sin(t*.7+p.ph)*mo,ty+Math.cos(t*.6+p.ph*1.3)*mo*.8]}
  function draw(){x.setTransform(DPR,0,0,DPR,0,0);x.clearRect(0,0,W,H);
   [false,true].forEach(function(c2){if(c2&&!o.col2)return;x.fillStyle=c2?o.col2:o.col;x.beginPath();P.forEach(function(p){if(!!p.c2!==c2&&o.col2)return;var r=o.r*p.r;x.moveTo(p.x+r,p.y);x.arc(p.x,p.y,r,0,6.283)});x.fill()})}
  function frame(now){if(!vis)return;requestAnimationFrame(frame);var dt=Math.min(.05,(now-last)/1000);last=now;if(!W)return;var t=now/1000;
   if(o.breathe){if(mode==='auto'){var ph=((now-t0)/1000%10)/10,tg=ph<.4?(1-Math.cos(Math.PI*ph/.4))/2:(1+Math.cos(Math.PI*(ph-.4)/.6))/2;s+=(tg-s)*Math.min(1,dt*3)}
    else if(mode==='in')s+=(1-s)*dt/1.2;else{s-=s*dt/1.8;idle+=dt;if(idle>6){mode='auto';t0=now-9500}}}
+  else if(o.apri)s+=((1-(o.ap||0))-s)*Math.min(1,dt*2.2);
+  if(o.rt)o.r+=(o.rt-o.r)*Math.min(1,dt*3);
   P.forEach(function(p,i){
    if(!libero&&pts&&b){var m=meta(p,i,t),e=1-Math.exp(-p.k*2.2*dt);p.x+=(m[0]-p.x)*e;p.y+=(m[1]-p.y)*e}
    else{p.a+=Math.sin(t*.3+p.ph)*.6*dt;var sp=(o.vel||12)*p.sp*dt;p.x+=Math.cos(p.a)*sp;p.y+=Math.sin(p.a)*sp*.6-1*dt;if(p.x<-6)p.x=W+6;if(p.x>W+6)p.x=-6;if(p.y<-6)p.y=H+6;if(p.y>H+6)p.y=-6}});
@@ -44,6 +46,7 @@ function campo(cv,o){
   forma:function(d,v,place){pts=punti(d,v,o.n,o.fade===undefined?.6:o.fade);vb=v;pl=place||centro(.8);luogo();P.forEach(function(p){p.k=.5+Math.random()*1.1});if(RM&&W){P.forEach(function(p,i){var t=meta(p,i,0);p.x=t[0];p.y=t[1]});draw()}return api},
   icona:function(k,place){var j=ICONE[k];return api.forma(j.d,j.v.split(' ').map(Number),place)},
   libero:function(v){libero=v;if(v)P.forEach(function(p){p.a=Math.random()*6.283});if(RM&&W){if(!v&&pts)P.forEach(function(p,i){var t=meta(p,i,0);p.x=t[0];p.y=t[1]});draw()}return api},
+  ricalcola:function(){luogo();return api},
   colore:function(c,c2){o.col=c;if(c2!==undefined)o.col2=c2;if(RM&&W)draw();return api}};
  return api}
 return{campo:campo,centro:centro,RM:RM}})();
