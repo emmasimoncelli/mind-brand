@@ -230,7 +230,6 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .bv .lk{position:absolute;left:8%;bottom:24%;width:30%;color:var(--avorio)}
 .bv .tl{position:absolute;left:8%;bottom:13%;font-size:2.2cqw;letter-spacing:.2em;color:var(--avorio);text-transform:uppercase}
 .bv .back .tl{left:auto;right:8%;color:var(--prugna);text-align:right;line-height:1.8}
-.giro{display:block;margin-top:14px;font-size:13px;opacity:.75}
 
 /* 09 applicazioni: social */
 .feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:max(600px,calc((100svh - 390px) / 2 / 1.25 * 4 + 30px));margin:0 auto}
